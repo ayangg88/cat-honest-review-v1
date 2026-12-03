@@ -24,3 +24,4 @@ python3 main.py
 ```
 
 The program creates `/output` if needed, writes `/output/entry.txt`, and prints the character count.
+Run it where `/output` is writable; the resulting file contains exactly 119 characters with no trailing newline.

@@ -1,4 +1,8 @@
-"""Publish a punctual cat's verdict as a checked UTF-8 artifact."""
+"""Publish a punctual cat's verdict as a checked UTF-8 artifact.
+
+Validation finishes before the destination is opened, so an invalid review
+cannot overwrite an existing entry. No trailing newline is added.
+"""
 
 from pathlib import Path
 
