@@ -1,4 +1,8 @@
-"""Write a cat's honest review to the bounty's output file."""
+"""Write a cat's honest review to the bounty's output file.
+
+Validate before creating output, then preserve the exact UTF-8 bytes without
+adding a trailing newline so the single-line entry stays submission-ready.
+"""
 
 from pathlib import Path
 

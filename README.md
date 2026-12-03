@@ -10,6 +10,7 @@ This cat appreciates punctual feeding times, but closed doors expose a serious g
 ## Why three stars
 
 Meal service earns credit; door service still needs work.
+The final sentence lets the human unknowingly review the complaint by sitting on it.
 
 ## How to run
 
