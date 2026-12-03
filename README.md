@@ -3,14 +3,19 @@
 ![Bounty](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)
 ![Reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/ayangg88/cat-honest-review-v1/reward.svg)
 
-This cat appreciates punctual feeding times, but closed doors expose a serious gap in human service. A complaint on the keyboard should finally get the human's attention.
+## The verdict
 
 > Three stars. He knows my feeding times but not my door times. I filed a complaint. It is on his keyboard. He sat on it.
 
-## Why three stars
+This cat appreciates punctual feeding times, but closed doors keep costing the human stars. A complaint left on the keyboard was meant to demand attention; the human found another use for it.
 
-Meal service earns credit; door service still needs work.
-The final sentence lets the human unknowingly review the complaint by sitting on it.
+## Project notes
+
+`main.py` is deterministic and uses only the Python standard library. It validates the review before writing its UTF-8 bytes.
+
+Referral code: ye9vf8mj
+
+License: MIT; see [LICENSE](LICENSE).
 
 ## How to run
 
@@ -18,8 +23,4 @@ The final sentence lets the human unknowingly review the complaint by sitting on
 python3 main.py
 ```
 
-Writes the review to `/output/entry.txt` and prints its character count. `main.py` is deterministic and stdlib-only.
-
-Referral code: `ye9vf8mj`
-
-License: MIT. See [LICENSE](LICENSE).
+The program creates `/output` if needed, writes `/output/entry.txt`, and prints the character count.
